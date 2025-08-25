@@ -28,19 +28,25 @@ function App() {
       }, 1500)
       };
       
+      /*const removeBodyClasses = ()=>{
+       document.body.classList.remove('bg-light')
+       document.body.classList.remove('bg-dark')
+       document.body.classList.remove('bg-primary')
+       document.body.classList.remove('bg-danger')
+       document.body.classList.remove('bg-success')
+       document.body.classList.remove('bg-warning')
+      } */
 
       const toggleMode = () => {
+        // console.log(cls)
+        // removeBodyClasses();
+        // document.body.classList.add('bg-'+cls)
         if(mode === 'light'){
         setMode('dark');
         document.body.style.backgroundColor = '#07264bff';
         showAlert("Dark mode has been enabled", "success");
         document.title = 'MyApp - Dark mode';
-        // setInterval(()=>{
-        //           document.title = 'MyApp is amazing mode';
-        // }, 2000);
-        // setInterval(()=>{
-        //           document.title = 'Install MyApp now';
-        // }, 1500);
+        
         }
         else{
         setMode('light');
